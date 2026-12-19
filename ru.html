@@ -69,13 +69,14 @@ p{margin:0 0 10px}
 .foot{max-width:980px;margin:0 auto;padding:0 12px 30px;font-size:12px;color:#64748b;line-height:1.6}
 
 /* tab navigation */
-.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;position:sticky;top:0;z-index:40;background:var(--bg);padding:8px 0 7px;margin:0 0 12px}
-.tab{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:7px 8px;cursor:pointer;font:inherit;text-align:start;color:var(--text);min-height:56px;box-shadow:0 1px 2px rgba(15,23,42,.04);transition:.15s}
+.tap-hint{font-size:12.5px;font-weight:800;color:#1e3a8a;background:#dbeafe;border:1px solid #93c5fd;border-radius:999px;display:inline-flex;align-items:center;gap:5px;padding:4px 12px;margin:0 0 8px}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;position:sticky;top:0;z-index:40;background:var(--bg);padding:4px 0 8px;margin:0 0 12px}
+.tab{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:7px 8px;cursor:pointer;font:inherit;text-align:start;color:var(--text);min-height:56px;min-width:0;box-shadow:0 1px 2px rgba(15,23,42,.04);transition:.15s}
 .tab:hover{border-color:#93c5fd}
 .tab .n{flex:0 0 23px;width:23px;height:23px;border-radius:50%;background:#162447;color:var(--gold);font-weight:800;font-size:12.5px;display:flex;align-items:center;justify-content:center;line-height:1}
 .tab .l{display:flex;flex-direction:column;min-width:0;line-height:1.22}
-.tab b{font-size:13.5px;font-weight:800}
-.tab em{font-style:normal;font-size:10.5px;color:#64748b;font-weight:700;line-height:1.25}
+.tab b{font-size:13.5px;font-weight:800;overflow-wrap:anywhere}
+.tab em{font-style:normal;font-size:10.5px;color:#64748b;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
 .tab.on{border-color:var(--blue);background:#fff;box-shadow:0 2px 10px rgba(37,99,235,.18)}
 .tab.on .n{background:var(--blue);color:#fff}
 .tab.on em{color:#1d4ed8}
@@ -84,7 +85,7 @@ p{margin:0 0 10px}
 .panel.on .card{animation:fadeUp .45s ease both}
 @keyframes slideIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@media(max-width:620px){.tabs{gap:4px}.tab{gap:3px;padding:6px 5px;min-height:62px}.tab .n{flex:0 0 20px;width:20px;height:20px;font-size:11px}.tab b{font-size:11.5px}.tab em{font-size:9.5px}}
+@media(max-width:640px){.tabs{position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 0 10px}.tab{gap:7px;padding:9px 10px;min-height:54px}.tab:last-child{grid-column:1 / -1;justify-content:center;min-height:46px}.tab .n{flex:0 0 22px;width:22px;height:22px;font-size:12px}.tab b{font-size:13px}.tab em{font-size:10.5px}}
 
 /* animated stage */
 .anim-box{background:linear-gradient(135deg,#0f172a,#1e3a8a);border-radius:14px;padding:12px 14px 10px;margin:0 0 14px;color:#fff;text-align:center;overflow:hidden;border:2px solid #3b82f6}
@@ -142,6 +143,7 @@ p{margin:0 0 10px}
   <p>С 3 января 2022 года родители и другие родственники из родной страны супруга-иммигранта, которые хотят остаться в Корее для помощи с детьми или по гуманитарным причинам, должны получить визу F-1-5 в представительстве Кореи за рубежом и въехать по ней. Въезд по краткосрочной визе со сменой статуса в Корее больше невозможен.</p>
 </div></header>
 <main>
+  <div class="tap-hint">👇 Нажмите на раздел, чтобы проверить</div>
   <div class="tabs" role="tablist"><button type="button" class="tab on" data-t="1" role="tab" aria-selected="true"><span class="n">1</span><span class="l"><b>Обзор</b><em>Как изменилось · цель</em></span></button><button type="button" class="tab" data-t="2" role="tab" aria-selected="false"><span class="n">2</span><span class="l"><b>Самопроверка</b><em>Сроки · пребывание</em></span></button><button type="button" class="tab" data-t="3" role="tab" aria-selected="false"><span class="n">3</span><span class="l"><b>Документы</b><em>Приглашающий · гость</em></span></button><button type="button" class="tab" data-t="4" role="tab" aria-selected="false"><span class="n">4</span><span class="l"><b>Ограничения</b><em>Нарушения · внимание</em></span></button><button type="button" class="tab" data-t="5" role="tab" aria-selected="false"><span class="n">5</span><span class="l"><b>Официальные источники</b><em>HiKorea</em></span></button></div>
   <section id="tab1" class="panel on" role="tabpanel"><div class="card"><h2>Обзор</h2><div class="anim-box"><svg viewBox="0 0 520 150" aria-hidden="true">
   <g class="f-float">
